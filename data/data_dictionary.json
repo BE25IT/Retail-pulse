@@ -1,0 +1,16 @@
+{
+  "Order ID": "Unique order identifier",
+  "Order Date": "Date the order was placed",
+  "Year": "Calendar year derived from Order Date",
+  "Region": "Sales region",
+  "State": "Customer state",
+  "Segment": "Customer segment",
+  "Category": "Product category",
+  "Sub-Category": "Product sub-category",
+  "Product": "Product name",
+  "Ship Mode": "Delivery speed selected by customer",
+  "Quantity": "Units in the order",
+  "Discount": "Discount rate applied to the order",
+  "Sales": "Net order value after discount (INR)",
+  "Profit": "Estimated order profit after product cost and freight (INR)"
+}
